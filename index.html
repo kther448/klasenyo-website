@@ -9,31 +9,30 @@
 <link rel="icon" href="assets/logo.png" type="image/png">
 <style>
 :root{color-scheme:light;font-family:Arial,Helvetica,sans-serif;color:#201a22;background:#fff;--purple:#750b89;--gutter:clamp(24px,5.6vw,96px)}
-*{box-sizing:border-box}body{margin:0;min-height:100vh;min-height:100svh;display:flex;flex-direction:column}button,a{-webkit-tap-highlight-color:transparent}button:focus-visible,a:focus-visible{outline:2px solid var(--purple);outline-offset:5px}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:4px}
-.header{height:88px;flex:none;display:flex;align-items:center;justify-content:space-between;padding:10px var(--gutter);gap:20px}.brand{width:102px;height:auto;display:block}.languages{display:flex;align-items:center;gap:16px}.languages button{padding:12px 1px 8px;border:0;border-bottom:2px solid transparent;background:none;color:#5e5762;font:600 12px/1.3 Arial,sans-serif;cursor:pointer}.languages button[aria-pressed=true]{color:var(--purple);border-color:var(--purple)}
-.hero{position:relative;isolation:isolate;flex:1;min-height:460px;display:flex;align-items:center;padding:70px var(--gutter);overflow:hidden;background:#293426}.photo{position:absolute;inset:0;z-index:-2;display:block;width:100%;height:100%;object-fit:cover;object-position:50% 47%}.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(15,17,14,.83) 0%,rgba(15,17,14,.69) 28%,rgba(15,17,14,.24) 56%,rgba(15,17,14,.06) 100%)}
-.copy{width:min(100%,460px);color:white}.launch{font-size:12px;line-height:1.5;font-weight:600;letter-spacing:.17em;text-transform:uppercase;margin:0 0 24px;color:#fff}.copy h1{font-weight:500;font-size:clamp(43px,4.8vw,72px);line-height:1.04;letter-spacing:-.055em;margin:0;max-width:100%;text-wrap:balance}.intro{font-size:clamp(16px,1.25vw,19px);line-height:1.6;max-width:340px;margin:22px 0 0;color:#fff}
-.footer{flex:none;padding:24px var(--gutter) 22px;background:#fff}.details{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}.small-label{font-size:11px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:#655e68;margin:0 0 10px;line-height:1.5}.stores{display:flex;align-items:center;gap:23px;flex-wrap:wrap}.store{display:inline-flex;align-items:center;gap:8px;font-size:16px;font-weight:600;white-space:nowrap;line-height:1.4}.store svg{width:23px;height:23px;flex:none}.contact{text-align:right}.email{font-size:16px;font-weight:500}.copyright{font-size:11px;line-height:1.5;color:#756e78;margin:20px 0 0;padding-top:12px;border-top:1px solid #e9e5eb}
-@media(max-width:700px){.header{height:72px}.brand{width:84px}.languages{gap:12px}.languages button{font-size:11px}.hero{display:block;padding:0;min-height:0;background:#fff;flex:1;overflow:visible}.photo{position:relative;inset:auto;height:clamp(220px,38svh,350px);object-position:54% 48%;z-index:auto}.hero::after{display:none}.copy{width:100%;padding:34px var(--gutter) 35px;color:#201a22}.launch{color:var(--purple);font-size:11px;margin-bottom:15px}.copy h1{font-size:clamp(44px,10vw,58px);max-width:100%;text-wrap:initial}.intro{color:#514b55;margin-top:15px;font-size:16px;max-width:360px}.footer{padding:22px var(--gutter);border-top:1px solid #e9e5eb}.details{align-items:flex-start;gap:22px;flex-direction:column}.contact{text-align:left}.stores{gap:20px}.copyright{margin-top:20px}}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;min-height:100svh;display:flex;flex-direction:column}select,a{-webkit-tap-highlight-color:transparent}select:focus-visible,a:focus-visible{outline:2px solid currentColor;outline-offset:4px}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:4px}
+.header{height:88px;flex:none;display:flex;align-items:center;justify-content:space-between;padding:10px var(--gutter);gap:20px}.brand{width:102px;height:auto;display:block}.languages{margin:0}.languages select{appearance:auto;border:0;background:transparent;color:#403b43;font:400 14px/1.5 Arial,Helvetica,sans-serif;padding:8px 3px;cursor:pointer;min-height:44px;max-width:100%;text-align:left}
+.hero{position:relative;isolation:isolate;flex:1;min-height:500px;display:grid;grid-template-rows:1fr auto;gap:36px;padding:0 var(--gutter);overflow:hidden;background:#293426;color:#fff}.photo{position:absolute;inset:0;z-index:-2;display:block;width:100%;height:100%;object-fit:cover;object-position:50% 47%}.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(15,17,14,.83) 0%,rgba(15,17,14,.54) 12%,transparent 35%),linear-gradient(90deg,rgba(15,17,14,.83) 0%,rgba(15,17,14,.69) 28%,rgba(15,17,14,.24) 56%,rgba(15,17,14,.06) 100%)}
+.copy{width:min(100%,460px);align-self:center;padding:60px 0 0}.launch{font-size:12px;line-height:1.5;font-weight:600;letter-spacing:.17em;text-transform:uppercase;margin:0 0 24px}.copy h1{font-weight:500;font-size:clamp(43px,4.8vw,72px);line-height:1.04;letter-spacing:-.055em;margin:0;max-width:100%;text-wrap:balance}.intro{font-size:clamp(16px,1.25vw,19px);line-height:1.6;max-width:340px;margin:22px 0 0}
+.footer{padding:0 0 23px;background:transparent}.details{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}.small-label{font-size:11px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:#fff;margin:0 0 10px;line-height:1.5}.stores{display:flex;align-items:center;gap:23px;flex-wrap:wrap}.store{display:inline-flex;align-items:center;gap:8px;font-size:16px;font-weight:600;white-space:nowrap;line-height:1.4}.store svg{width:23px;height:23px;flex:none}.contact{text-align:right}.email{font-size:16px;font-weight:500}.copyright{font-size:11px;line-height:1.5;color:#fff;margin:20px 0 0;padding-top:12px;border-top:1px solid rgba(255,255,255,.38)}
+@media(max-width:700px){.header{height:72px}.brand{width:84px}.languages select{font-size:13px}.hero{min-height:calc(100svh - 72px);gap:34px;padding:clamp(150px,27svh,260px) var(--gutter) 0}.photo{object-position:62% 48%}.hero::after{background:linear-gradient(180deg,rgba(15,17,14,.10) 0%,rgba(15,17,14,.15) 12%,rgba(15,17,14,.66) 32%,rgba(15,17,14,.76) 58%,rgba(15,17,14,.88) 100%)}.copy{width:100%;padding:0;align-self:end}.launch{font-size:11px;margin-bottom:15px}.copy h1{font-size:clamp(40px,10vw,58px);text-wrap:initial;overflow-wrap:break-word}.intro{margin-top:15px;font-size:16px;max-width:360px}.details{align-items:flex-start;gap:20px;flex-direction:column}.contact{text-align:left}.stores{gap:20px}.copyright{margin-top:20px}.footer{padding-bottom:24px}}
 @media(max-width:700px){html[lang=es] .copy h1{font-size:clamp(34px,8.8vw,55px)}}
-@media(max-width:350px){.header{gap:10px}.languages{gap:8px}.stores{gap:13px}.store{font-size:14px}.store svg{width:20px;height:20px}}
+@media(max-width:350px){.header{gap:10px}.stores{gap:13px}.store{font-size:14px}.store svg{width:20px;height:20px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
 <header class="header">
 <img class="brand" src="assets/logo.png" alt="Klasenyo" width="102" height="66">
-<nav class="languages" aria-label="Language" data-aria="language">
-<button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
-<button type="button" data-lang="fr" lang="fr" aria-label="Français" aria-pressed="false">FR</button>
-<button type="button" data-lang="ht" lang="ht" aria-label="Kreyòl ayisyen" aria-pressed="false">HT</button>
-<button type="button" data-lang="es" lang="es" aria-label="Español" aria-pressed="false">ES</button>
-</nav>
+<div class="languages"><select id="language-select" aria-label="Language" data-aria="language">
+<option value="en" lang="en">English</option>
+<option value="fr" lang="fr">Français</option>
+<option value="ht" lang="ht">Kreyòl ayisyen</option>
+<option value="es" lang="es">Español</option>
+</select></div>
 </header>
 <main class="hero" aria-labelledby="headline">
 <img class="photo" src="assets/campus.webp" alt="Students walking on a campus" data-alt="photo" fetchpriority="high">
 <div class="copy"><p class="launch" data-t="launch">Launching in 2027</p><h1 id="headline" data-t="headline">Coming soon.</h1><p class="intro" data-t="intro">Connecting schools, students, teachers and families.</p></div>
-</main>
 <footer class="footer">
 <div class="details">
 <section aria-labelledby="availability"><p class="small-label" id="availability" data-t="availability">Available soon on</p><div class="stores">
@@ -44,6 +43,7 @@
 </div>
 <p class="copyright">© <span id="year">2026</span> Klasenyo. <span data-t="rights">All rights reserved.</span></p>
 </footer>
+</main>
 <script>
 'use strict';
 const translations={
@@ -53,8 +53,8 @@ const translations={
  es:{title:'Klasenyo — Próximamente',description:'Klasenyo conecta centros educativos, estudiantes, docentes y familias. Llega en 2027.',language:'Idioma',photo:'Estudiantes caminando por un campus',launch:'Lanzamiento en 2027',headline:'Próximamente.',intro:'Conectamos centros educativos, estudiantes, docentes y familias.',availability:'Próximamente en',contact:'Contacto',rights:'Todos los derechos reservados.'}
 };
 function validLanguage(lang){return Object.prototype.hasOwnProperty.call(translations,lang)}
-function chooseLanguage(lang){if(!validLanguage(lang))return;const t=translations[lang];document.documentElement.lang=lang;document.title=t.title;document.querySelector('meta[name="description"]').content=t.description;document.querySelectorAll('[data-t]').forEach(el=>el.textContent=t[el.dataset.t]);document.querySelectorAll('[data-aria]').forEach(el=>el.setAttribute('aria-label',t[el.dataset.aria]));document.querySelectorAll('[data-alt]').forEach(el=>el.alt=t[el.dataset.alt]);document.querySelectorAll('[data-lang]').forEach(el=>el.setAttribute('aria-pressed',String(el.dataset.lang===lang)));try{localStorage.setItem('klasenyo-language',lang)}catch{}}
-let preferred='';try{preferred=localStorage.getItem('klasenyo-language')||''}catch{}const browser=(navigator.language||'en').split('-')[0];chooseLanguage(validLanguage(preferred)?preferred:validLanguage(browser)?browser:'en');document.querySelectorAll('[data-lang]').forEach(el=>el.addEventListener('click',()=>chooseLanguage(el.dataset.lang)));document.getElementById('year').textContent=new Date().getFullYear();
+function chooseLanguage(lang){if(!validLanguage(lang))return;const t=translations[lang];document.documentElement.lang=lang;document.title=t.title;document.querySelector('meta[name="description"]').content=t.description;document.querySelectorAll('[data-t]').forEach(el=>el.textContent=t[el.dataset.t]);document.querySelectorAll('[data-aria]').forEach(el=>el.setAttribute('aria-label',t[el.dataset.aria]));document.querySelectorAll('[data-alt]').forEach(el=>el.alt=t[el.dataset.alt]);document.getElementById('language-select').value=lang;try{localStorage.setItem('klasenyo-language',lang)}catch{}}
+let preferred='';try{preferred=localStorage.getItem('klasenyo-language')||''}catch{}const browser=(navigator.language||'en').split('-')[0];chooseLanguage(validLanguage(preferred)?preferred:validLanguage(browser)?browser:'en');document.getElementById('language-select').addEventListener('change',e=>chooseLanguage(e.target.value));document.getElementById('year').textContent=new Date().getFullYear();
 </script>
 </body>
 </html>
