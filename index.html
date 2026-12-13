@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#293426">
 <meta name="description" content="Klasenyo is a digital platform for schools, universities, students, teachers and families. Courses, grades, school management and offline learning. Coming in 2027.">
 <title>Klasenyo | Education, without limits. Coming in 2027</title>
 <link rel="canonical" href="https://klasenyo.com/">
@@ -42,11 +42,25 @@
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 .contact-links{display:flex;align-items:center;justify-content:flex-end;gap:6px;flex-wrap:wrap}.contact-links .email{margin-right:8px}.social-link{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;flex:none;color:inherit}.social-link svg{width:20px;height:20px;display:block}.social-link:hover{opacity:.8;text-decoration:none}@media(max-width:700px){.contact-links{justify-content:flex-start}.contact-links .email{margin-right:4px}}
 .features{font-size:13px;line-height:1.7;max-width:420px;margin:18px 0 0;font-weight:400;color:#fff}.intro{max-width:410px}@media(max-width:700px){.copy h1{font-size:clamp(34px,8.8vw,55px)}.features{font-size:12px;line-height:1.65;margin-top:12px}.hero{padding-top:clamp(110px,21svh,210px)}}
+/* Full-bleed launch page: header and footer sit directly on the photograph. */
+:root{background:#293426;color:#fff}
+.header{position:absolute;inset:0 0 auto;z-index:2;height:76px;padding:10px var(--gutter);color:#fff;background:transparent}
+.brand{width:90px;filter:brightness(0) invert(1)}
+.languages select{color:#fff;color-scheme:dark;font-weight:400;background:transparent}
+.languages option{background:#222;color:#fff}
+.hero{min-height:100vh;min-height:100svh;padding-top:76px;gap:24px}
+.hero::after{background:linear-gradient(180deg,rgba(15,17,14,.57) 0%,transparent 22%),linear-gradient(0deg,rgba(15,17,14,.83) 0%,rgba(15,17,14,.54) 12%,transparent 35%),linear-gradient(90deg,rgba(15,17,14,.83) 0%,rgba(15,17,14,.69) 28%,rgba(15,17,14,.24) 56%,rgba(15,17,14,.06) 100%)}
+.copy{padding-top:20px}
+.footer{padding-bottom:15px}
+.details{gap:16px}
+.small-label{margin-bottom:6px}
+.copyright{margin-top:12px;padding-top:9px;border-top-color:rgba(255,255,255,.22)}
+@media(max-width:700px){.header{height:68px}.brand{width:76px}.hero{min-height:100vh;min-height:100svh;padding-top:clamp(150px,27svh,235px);gap:24px}.hero::after{background:linear-gradient(180deg,rgba(15,17,14,.64) 0%,rgba(15,17,14,.18) 15%,rgba(15,17,14,.12) 23%,rgba(15,17,14,.72) 42%,rgba(15,17,14,.82) 70%,rgba(15,17,14,.89) 100%)}.copy{padding:0}.details{gap:12px}.footer{padding-bottom:15px}}
 </style>
 </head>
 <body>
 <header class="header">
-<img class="brand" src="assets/logo.png" alt="Klasenyo" width="102" height="66">
+<img class="brand" src="assets/logo.png" alt="Klasenyo" width="90" height="60">
 <div class="languages"><select id="language-select" aria-label="Language" data-aria="language">
 <option value="en" lang="en">English</option>
 <option value="fr" lang="fr">Français</option>
