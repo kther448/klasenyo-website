@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://klasenyo.com/sitemap.xml
